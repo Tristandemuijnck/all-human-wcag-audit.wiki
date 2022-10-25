@@ -31,3 +31,16 @@ Fout:
 * Heading elements are not in a sequentially-descending order
    * Heading elements moeten in de juiste volgorde gebruikt worden.
    * Zorg dat een `H1` wordt opgevolgd door een `H2` en niet een `H3`. Maak ook geen gebruik van heading tags als de tekst niet echt een heading is.
+
+***
+
+## Handmatige test
+De volgende tests zijn handmatig uitgevoerd.
+
+### Keyboard
+* Niet alle elementen hebben een duidelijke outline. Het is niet altijd duidelijk waar de focus precies ligt, omdat er geen outline aanwezig is.
+* De dropdown voor categorieen werkt niet met tab. Het is niet mogelijk om dit menu te openen met tab.
+
+### Screenreader
+* Niet alle links bevatten een beschrijving.
+* Niet alle images bevatten een beschrijving.
