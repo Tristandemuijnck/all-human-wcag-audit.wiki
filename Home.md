@@ -44,3 +44,10 @@ De volgende tests zijn handmatig uitgevoerd.
 ### Screenreader
 * Niet alle links bevatten een beschrijving.
 * Niet alle images bevatten een beschrijving.
+
+### Interactieve elements
+* Enkele elementen bevatten geen on hover of andere hint dat het element interactief is.
+
+### Headings & landmarks
+* Er wordt gebruik gemaakt van `<main>` en `<nav>` elementen.
+* Er wordt gebruik gemaakt van `<h2>` maar niet van `<h1>`. Niet alle headers worden op goede volgorde gebruikt, er worden nummers overgeslagen. 
